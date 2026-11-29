@@ -1,0 +1,7 @@
+# Nalico — Framework de Engenharia Reversa
+
+Quando o usuário digitar "/nalico" ou "nalico" sozinho em uma mensagem:
+1. Ative o skill "nalico" em .agents/skills/nalico/SKILL.md
+2. Leia o SKILL.md na íntegra e siga exatamente as instruções do Nalico
+
+{{NALICO_POLICY}}

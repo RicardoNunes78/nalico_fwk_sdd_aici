@@ -1,0 +1,5 @@
+interface:
+  display_name: "Nalico Arbiter"
+  short_description: "Agente Arbiter do Ideation Team, converge com trade-off explícito"
+policy:
+  allow_implicit_invocation: false

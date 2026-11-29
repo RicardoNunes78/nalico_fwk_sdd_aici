@@ -1,0 +1,60 @@
+# hooks.yml
+# Ganchos opcionais executados antes ou depois dos skills forward do Nalico.
+#
+# Esquema por gancho:
+#   command:     comando que será sugerido (optional: true) ou exigido (optional: false)
+#   description: texto curto exibido ao usuário
+#   enabled:     true | false. Sem esse campo, vale como true.
+#   optional:    true (apresenta link clicável) | false (executa automaticamente e aguarda)
+#
+# Regras:
+#   YAML inválido aqui é tolerado: o skill segue normalmente, apenas sem ganchos.
+#   Não há DSL de condição neste arquivo. Se um gancho não deve rodar, use enabled: false.
+#
+# Por padrão, todos os ganchos chegam vazios. Adicione apenas os que fazem sentido para o seu projeto.
+
+schema-version: 1
+
+# Ganchos do /nalico-requirements
+before-requirements: []
+after-requirements: []
+
+# Ganchos do /nalico-clarify
+before-clarify: []
+after-clarify: []
+
+# Ganchos do /nalico-plan
+before-plan: []
+after-plan: []
+
+# Ganchos do /nalico-to-do
+before-to-do: []
+after-to-do: []
+
+# Ganchos do /nalico-audit
+before-audit: []
+after-audit: []
+
+# Ganchos do /nalico-quality
+before-quality: []
+after-quality: []
+
+# Ganchos do /nalico-coding
+before-coding: []
+after-coding: []
+
+# Ganchos do /nalico-code-express
+before-code-express: []
+after-code-express: []
+
+# Ganchos do /nalico-add
+before-add: []
+after-add: []
+
+# Ganchos do /nalico-sync
+before-sync: []
+after-sync: []
+
+# Ganchos do /nalico-principles
+before-principles: []
+after-principles: []

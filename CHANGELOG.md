@@ -1,0 +1,25 @@
+# Changelog
+
+All notable changes to this project are documented in this file.
+
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+### Added
+- `/nalico-specs`: interview-based command that creates one spec per feature in `_nalico_sdd/specs/`, with numbered business rules (`RN-NN-NNN`), implementation steps (`PS-NN-MMM`) and an execution order listed in `index.md`.
+- `/nalico-new` delegates its specs stage to `/nalico-specs`. In express mode, `/nalico-specs` runs without questions and marks inferred rules.
+- `/nalico-forward` reads `_nalico_sdd/specs/` as the entry point when `index.md` exists.
+- Licensing and governance documents: `NOTICE.md`, `LICENSING.md`, `THIRD_PARTY_NOTICES.md`, `CHANGELOG.md`, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md` and `CLAUDE.md`.
+
+### Changed
+- Project renamed from Reversa to Nalico: package name, CLI command, output folders (`_nalico_sdd/`, `.nalico/`), agent names (`nalico-*`) and documentation.
+- Copyright notice in `LICENSE` now includes the maintainer of the derived project, in addition to the original copyright.
+- Project links now point to the derived repository. The original project is still credited in `NOTICE.md`.
+
+### Removed
+- `nalico-spec-sdd` is no longer installed. Its skill folder was moved to `archive/nalico-spec-sdd/`, and it has no role in the greenfield pipeline.
+
+## [1.3.6]
+
+Version inherited from the original project (Reversa). Its release history is kept in the original repository: https://github.com/sandeco/reversa

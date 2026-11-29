@@ -1,0 +1,5 @@
+interface:
+  display_name: "Nalico Docs Mapper"
+  short_description: "Mapeador do Time Nalico Docs"
+policy:
+  allow_implicit_invocation: false

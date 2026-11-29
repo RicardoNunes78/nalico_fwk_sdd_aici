@@ -1,0 +1,3 @@
+interface:
+  display_name: "Nalico Debugger"
+  short_description: "Registrador de bugs do Nalico: intake, triagem, dedupe,…"

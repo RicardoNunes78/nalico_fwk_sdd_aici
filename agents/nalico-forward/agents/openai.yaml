@@ -1,0 +1,3 @@
+interface:
+  display_name: "Nalico Forward"
+  short_description: "Orquestrador do ciclo forward do Nalico: detecta o estágio…"

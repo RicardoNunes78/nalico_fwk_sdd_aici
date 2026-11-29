@@ -1,0 +1,5 @@
+interface:
+  display_name: "Nalico Docs Analyst"
+  short_description: "Analista do Time Nalico Docs"
+policy:
+  allow_implicit_invocation: false

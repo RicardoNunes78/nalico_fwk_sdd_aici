@@ -1,0 +1,5 @@
+interface:
+  display_name: "Nalico Debugger Fix"
+  short_description: "Corretor de bugs do Nalico: reproduz, investiga causa raiz,…"
+policy:
+  allow_implicit_invocation: false
