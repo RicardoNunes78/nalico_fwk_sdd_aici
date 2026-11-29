@@ -89,6 +89,14 @@
         <xhtml:link rel="alternate" hreflang="pt" href="https://ricardonunes78.github.io/nalico_fwk_sdd_aici/pt/por-que-nalico/"/>
     </url>
     <url>
+        <loc>https://ricardonunes78.github.io/nalico_fwk_sdd_aici/roteiro-teste-nalico-specs/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ricardonunes78.github.io/nalico_fwk_sdd_aici/roteiro-teste-nalico-specs/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://ricardonunes78.github.io/nalico_fwk_sdd_aici/es/roteiro-teste-nalico-specs/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://ricardonunes78.github.io/nalico_fwk_sdd_aici/pt/roteiro-teste-nalico-specs/"/>
+    </url>
+    <url>
         <loc>https://ricardonunes78.github.io/nalico_fwk_sdd_aici/uso/</loc>
         <lastmod>2026-11-29</lastmod>
         <changefreq>daily</changefreq>
@@ -433,6 +441,14 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://ricardonunes78.github.io/nalico_fwk_sdd_aici/es/por-que-nalico/"/>
     </url>
     <url>
+        <loc>https://ricardonunes78.github.io/nalico_fwk_sdd_aici/pt/roteiro-teste-nalico-specs/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://ricardonunes78.github.io/nalico_fwk_sdd_aici/pt/roteiro-teste-nalico-specs/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ricardonunes78.github.io/nalico_fwk_sdd_aici/roteiro-teste-nalico-specs/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://ricardonunes78.github.io/nalico_fwk_sdd_aici/es/roteiro-teste-nalico-specs/"/>
+    </url>
+    <url>
         <loc>https://ricardonunes78.github.io/nalico_fwk_sdd_aici/pt/uso/</loc>
         <lastmod>2026-11-29</lastmod>
         <changefreq>daily</changefreq>
@@ -775,6 +791,14 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://ricardonunes78.github.io/nalico_fwk_sdd_aici/es/por-que-nalico/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://ricardonunes78.github.io/nalico_fwk_sdd_aici/por-que-nalico/"/>
         <xhtml:link rel="alternate" hreflang="pt" href="https://ricardonunes78.github.io/nalico_fwk_sdd_aici/pt/por-que-nalico/"/>
+    </url>
+    <url>
+        <loc>https://ricardonunes78.github.io/nalico_fwk_sdd_aici/es/roteiro-teste-nalico-specs/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://ricardonunes78.github.io/nalico_fwk_sdd_aici/es/roteiro-teste-nalico-specs/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ricardonunes78.github.io/nalico_fwk_sdd_aici/roteiro-teste-nalico-specs/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://ricardonunes78.github.io/nalico_fwk_sdd_aici/pt/roteiro-teste-nalico-specs/"/>
     </url>
     <url>
         <loc>https://ricardonunes78.github.io/nalico_fwk_sdd_aici/es/uso/</loc>
