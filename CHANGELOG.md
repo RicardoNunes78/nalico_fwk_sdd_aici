@@ -11,6 +11,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - `/nalico-new` delegates its specs stage to `/nalico-specs`. In express mode, `/nalico-specs` runs without questions and marks inferred rules.
 - `/nalico-forward` reads `_nalico_sdd/specs/` as the entry point when `index.md` exists.
 - Licensing and governance documents: `NOTICE.md`, `LICENSING.md`, `THIRD_PARTY_NOTICES.md`, `CHANGELOG.md`, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md` and `CLAUDE.md`.
+- `scripts/check-specs.py`: validates `_nalico_sdd/specs/` (index, file names, rule IDs, Quando/Então, dependencies, status).
+- `docs/roteiro-teste-nalico-specs.md`: step-by-step test plan for `/nalico-specs` and the greenfield flow.
 
 ### Changed
 - Project renamed from Reversa to Nalico: package name, CLI command, output folders (`_nalico_sdd/`, `.nalico/`), agent names (`nalico-*`) and documentation.
