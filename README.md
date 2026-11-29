@@ -23,15 +23,19 @@ Nalico is a specification reverse-engineering framework. Install it inside a leg
 
 ## Why Nalico exists
 
-Most production systems carry years of accumulated knowledge: implicit business rules, undocumented architectural decisions, critical logic buried in code nobody wants to touch. That knowledge exists, but it's trapped.
+Software development stems from the human capacity to transform ideas, needs, and business knowledge into technological solutions. Traditional software engineering concepts—such as requirements, business rules, process modeling, architectural patterns, and integration contracts—remain fundamental, regardless of the technologies employed in their implementation.
 
-AI agents are transformative for creating and evolving software, but they depend on specifications to operate safely. For new systems, you write the spec and the agent executes. For legacy systems — or those built with pure vibe coding — there is no spec: the agent has no way of knowing what it cannot break.
+Artificial Intelligence agents are ushering in a new era in software engineering, significantly expanding the ability to create, implement, and evolve solutions. However, to operate with precision, autonomy, and security, these agents require structured specifications, well-defined contexts, and consistent guidelines.
 
-**Nalico is the bridge between the legacy system and AI agents.**
+**NALICO acts as a bridge between the human conception of software and the execution capabilities of Artificial Intelligence agents.**
 
-It analyzes the existing code, extracts accumulated knowledge (business rules, flows, module contracts, retroactive architectural decisions) and transforms everything into executable, traceable specifications ready for any coding agent.
+The framework transforms ideas, requirements, domain knowledge, business rules, data models, operational workflows, and architectural decisions into structured, executable, and traceable specifications—ready to guide software development agents.
 
-The result is not documentation for humans to read. These are **operational contracts** that allow an agent to evolve the system with fidelity to what already exists.
+Its approach establishes a connection between traditional software engineering foundations and new AI-driven development paradigms, such as Spec-Driven Development (SDD), Context Engineering, and Agentic AI.
+
+Going far beyond the mere production of descriptive documentation, NALICO establishes operational contracts that steer the creation and evolution of systems, ensuring greater architectural consistency, predictability, governance, and alignment with business objectives.
+
+The purpose of NALICO is not to replace traditional software engineering, but to enhance it—transforming the human ability to conceive solutions into an AI-assisted capacity to bring them to fruition.
 
 ---
 
