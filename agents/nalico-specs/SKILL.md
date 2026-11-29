@@ -1,6 +1,6 @@
 ---
 name: nalico-specs
-description: 'Cria specs de software do zero por meio de entrevista guiada. Gera um arquivo .md por feature em `_nalico_sdd/specs/`, com regras de negócio enumeradas (RN-NN-NNN) e ordem de execução. Use com "/nalico-specs", "criar especificações", "entrevistar para specs", "regras de negócio do zero".'
+description: 'Cria specs de software do zero por entrevista guiada: um arquivo .md por feature em _nalico_sdd/specs/, com regras de negócio enumeradas (RN-NN-NNN) e ordem de execução. Ativação: /nalico-specs (também executada pelo /nalico-new no estágio de specs).'
 disable-model-invocation: true
 license: MIT
 compatibility: Claude Code, Codex, Cursor, Gemini CLI e demais agentes compatíveis com Agent Skills.
