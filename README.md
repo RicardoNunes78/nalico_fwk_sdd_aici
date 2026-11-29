@@ -7,9 +7,9 @@
 
 [![Paper original do Reversa](docs/img/nalico-paper.png)](https://arxiv.org/abs/2605.18684)
 
-[![English Docs](https://img.shields.io/badge/DOCS-English-009c3b?style=for-the-badge&logo=material-for-mkdocs&logoColor=white&labelColor=2d2d2d)](https://ricardonunes78.github.io/nalico_fwk_sdd_aici/)<br>
-[![Português Docs](https://img.shields.io/badge/DOCS-Portugu%C3%AAs-ffcc00?style=for-the-badge&logo=material-for-mkdocs&logoColor=black&labelColor=2d2d2d)](https://ricardonunes78.github.io/nalico_fwk_sdd_aici/pt/)<br>
-[![Español Docs](https://img.shields.io/badge/DOCS-Espa%C3%B1ol-c60b1e?style=for-the-badge&logo=material-for-mkdocs&logoColor=white&labelColor=2d2d2d)](https://ricardonunes78.github.io/nalico_fwk_sdd_aici/es/)
+[![English Docs](https://img.shields.io/badge/DOCS-English-009c3b?style=for-the-badge&logo=material-for-mkdocs&logoColor=white&labelColor=2d2d2d)](https://github.com/RicardoNunes78/nalico_fwk_sdd_aici/Badges/)<br>
+[![Português Docs](https://img.shields.io/badge/DOCS-Portugu%C3%AAs-ffcc00?style=for-the-badge&logo=material-for-mkdocs&logoColor=black&labelColor=2d2d2d)](https://github.com/RicardoNunes78/nalico_fwk_sdd_aici/Badges/)<br>
+[![Español Docs](https://img.shields.io/badge/DOCS-Espa%C3%B1ol-c60b1e?style=for-the-badge&logo=material-for-mkdocs&logoColor=white&labelColor=2d2d2d)](https://github.com/RicardoNunes78/nalico_fwk_sdd_aici/Badges/)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
