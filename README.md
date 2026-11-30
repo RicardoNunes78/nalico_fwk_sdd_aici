@@ -59,7 +59,7 @@ The installer will:
 > Nalico **never deletes or modifies** existing files in your project.
 > Agents write only to `.nalico/` and the output folder (`_nalico_sdd/` by default).
 
-**Requirements:** Node.js 18+
+**Requirements:** Node.js 18+ and **Docker Desktop** installed and running locally. Every project runs with Docker (Docker First): the first deliverable is a Hello World in three environments (dev, uat and prd).
 
 ---
 

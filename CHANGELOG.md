@@ -7,6 +7,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 ## [Unreleased]
 
 ### Added
+- Docker First: every project runs with Docker Desktop (premise, installed and running locally). Templates in `templates/docker/` give a Hello World with three Compose profiles: dev (port 8080), uat (8081) and prd (8082). The installer copies them to `.nalico/templates/docker/`.
+- `/nalico-specs` always writes the foundation feature `00-fundacao.md`: Hello World in dev, uat and prd, a prerequisite of every other feature. `check-specs.py` accepts numbering from 00.
+- Installer warns when Docker Desktop is not running, without blocking the installation.
 - `/nalico-specs`: interview-based command that creates one spec per feature in `_nalico_sdd/specs/`, with numbered business rules (`RN-NN-NNN`), implementation steps (`PS-NN-MMM`) and an execution order listed in `index.md`.
 - `/nalico-new` delegates its specs stage to `/nalico-specs`. In express mode, `/nalico-specs` runs without questions and marks inferred rules.
 - `/nalico-forward` reads `_nalico_sdd/specs/` as the entry point when `index.md` exists.

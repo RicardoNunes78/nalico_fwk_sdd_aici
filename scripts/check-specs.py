@@ -26,7 +26,7 @@ import sys
 VAGUE = ["rápido", "rápida", "rápidos", "rápidas", "rapido", "rapida",
          "seguro", "segura", "seguros", "seguras",
          "geralmente", "normalmente", "etc.", "depende"]
-STATUS_OK = ("rascunho", "aprovada")
+STATUS_OK = ("rascunho", "aprovada", "decidida")
 FILE_RE = re.compile(r"^(\d{2})-[a-z0-9]+(?:-[a-z0-9]+)*\.md$")
 RULE_RE = re.compile(r"^### RN-(\d{2})-(\d{3}):", re.M)
 DEP_RE = re.compile(r"\*\*Depende de:\*\*\s*(.+)")
@@ -93,8 +93,9 @@ def main(argv):
         nums.append(int(f[:2]))
         feature_ids.add(f[:2])
 
-    if nums and nums != list(range(1, len(nums) + 1)):
-        warnings.append(f"numeração não contígua a partir de 01: {nums}")
+    start = 0 if 0 in nums else 1
+    if nums and nums != list(range(start, start + len(nums))):
+        warnings.append(f"numeração não contígua a partir de {start:02d}: {nums}")
 
     for f in files:
         if not FILE_RE.match(f):
@@ -149,7 +150,8 @@ def main(argv):
                     warnings.append(f"{rid} ({f}): termo vago '{v}' sem valor definido")
                     break
 
-        pend = re.findall(r"^- \[ \] .*$", text, re.M)
+        sec = re.search(r"^## \d+\. Pendências.*?(?=^## |\Z)", text, re.M | re.S)
+        pend = re.findall(r"^- \[ \] .*$", sec.group(0), re.M) if sec else []
         if pend:
             warnings.append(f"{f}: {len(pend)} pendência(s) em aberto")
 

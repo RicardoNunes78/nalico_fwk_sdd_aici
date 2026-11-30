@@ -32,3 +32,11 @@ Quando precisar coletar requisitos ou decisões do usuário, faça em forma de e
 - texto livre só para nomes, descrições e regras de negócio;
 - Enter aceita a recomendação;
 - o formato completo está em `agents/nalico/references/interview-style.md` (ou `.agents/skills/nalico/references/interview-style.md`).
+
+## Docker First
+
+Todo o desenvolvimento deste projeto roda em Docker.
+- Premissa: Docker Desktop instalado e ativo localmente.
+- Execute o projeto com Docker Compose, um perfil por ambiente: `dev`, `uat` e `prd`.
+- O primeiro entregável de todo projeto é um Hello World local, executado nos três ambientes. Ele está especificado em `_nalico_sdd/specs/00-fundacao.md`.
+- Templates de referência: `.nalico/templates/docker/`.

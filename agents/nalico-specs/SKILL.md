@@ -80,6 +80,8 @@ Faça as perguntas em blocos de até 3, de preferência com menu de opções da 
 
 **Quando o usuário não souber:** proponha uma opção com justificativa curta e marque como `🟡 sugerida`. Só vira `🟢 decidida` quando ele confirmar. Se ele recusar qualquer sugestão, registre `⚠️ INDEFINIDO` e adicione à seção Pendências do `stack.md`.
 
+**Premissa Docker First:** a execução do projeto é sempre por Docker. Registre no `stack.md` a linha `Execução: Docker Desktop` com status 🟢 decidida, e não pergunte isso ao usuário. Docker Desktop instalado e ativo localmente é premissa obrigatória.
+
 **Formato do `stack.md`:**
 
 | Categoria | Decisão | Versão | Justificativa | Status |
@@ -122,6 +124,8 @@ Antes de gravar, verifique e corrija:
 Se algum item falhar, corrija com o usuário antes de gravar.
 
 ### Fase 4: gravação
+
+Antes de qualquer feature, grave sempre `_nalico_sdd/specs/00-fundacao.md` a partir de `references/fundacao_template.md`. Ela é a feature de fundação: Hello World local nos três ambientes (dev, uat e prd) com Docker. Não é perguntada e não depende de nenhuma outra feature. As features do usuário começam em 01 e dependem dela.
 
 1. Grave cada feature em `_nalico_sdd/specs/NN-slug.md` a partir do template. Status inicial: `🟡 rascunho`.
 2. Grave `_nalico_sdd/specs/index.md` com a tabela de ordem, dependências, número de regras e status de cada feature.

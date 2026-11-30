@@ -1,0 +1,32 @@
+# Docker Compose do Nalico: três ambientes em perfis separados.
+#   dev  -> desenvolvimento local           (porta 8080)
+#   uat  -> homologação (UAT)               (porta 8081)
+#   prd  -> produção                        (porta 8082)
+#
+# Execução:  docker compose --profile dev up --build
+# Requer Docker Desktop instalado e ativo.
+
+services:
+  app-dev:
+    profiles: ["dev"]
+    build: .
+    env_file: .env.dev
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+
+  app-uat:
+    profiles: ["uat"]
+    build: .
+    env_file: .env.uat
+    ports:
+      - "8081:80"
+    restart: unless-stopped
+
+  app-prd:
+    profiles: ["prd"]
+    build: .
+    env_file: .env.prd
+    ports:
+      - "8082:80"
+    restart: unless-stopped
