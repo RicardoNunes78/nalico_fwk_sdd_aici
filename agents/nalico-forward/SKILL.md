@@ -59,7 +59,7 @@ Quando existir `<output_folder>/specs/index.md` (gerado pelo `/nalico-specs` ou 
 3. Se a feature estiver `🟡 rascunho`, avise o usuário e só siga após confirmação explícita. Nunca trate rascunho como aprovado.
 4. Não avance para uma feature cujas dependências ("Depende de") não estejam concluídas.
 5. Passe `specs/NN-<feature>.md` como âncora ao `/nalico-requirements`. As regras `RN-NN-MMM` são a fonte de verdade e os passos `PS-NN-MMM` definem a sequência de implementação.
-6. Pendências (seção 7 da spec) com itens abertos bloqueiam a implementação até o usuário responder ou aprovar a premissa.
+6. Pendências (seção 8 da spec) com itens abertos bloqueiam a implementação até o usuário responder ou aprovar a premissa.
 7. O forward não edita specs. Mudança de regra volta para `/nalico-specs`.
 
 ## Organização das specs

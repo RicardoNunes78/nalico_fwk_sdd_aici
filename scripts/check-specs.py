@@ -10,6 +10,8 @@ Sai com código 1 se houver erros; avisos não reprovam.
 
 Regras verificadas (ver agents/nalico-specs/SKILL.md):
   - index.md existe e lista cada arquivo de feature
+  - stack.md existe e não tem tecnologias ⚠️ INDEFINIDO nem 🟡 pendentes (avisos)
+  - cada feature tem a seção '2. Stack aplicável'
   - arquivos NN-slug.md, numeração contígua a partir de 01
   - cada regra RN-NN-MMM tem ID único, prefixo NN igual ao do arquivo,
     e as formas **Quando:** e **Então:** (regras canceladas são ignoradas)
@@ -65,7 +67,19 @@ def main(argv):
         index_text = open(index_path, encoding="utf-8").read()
         ok.append("index.md existe")
 
-    files = sorted(f for f in os.listdir(base) if f.endswith(".md") and f != "index.md")
+    stack_path = os.path.join(base, "stack.md")
+    if not os.path.isfile(stack_path):
+        errors.append("stack.md ausente (fase 1b de stack não foi concluída)")
+    else:
+        stack_text = open(stack_path, encoding="utf-8").read()
+        ok.append("stack.md existe")
+        if "INDEFINIDO" in stack_text:
+            warnings.append("stack.md: há tecnologias ⚠️ INDEFINIDO")
+        if "🟡" in stack_text:
+            warnings.append("stack.md: há tecnologias 🟡 sugeridas ainda não confirmadas")
+
+    files = sorted(f for f in os.listdir(base)
+                   if f.endswith(".md") and f not in ("index.md", "stack.md"))
     if not files:
         errors.append("nenhuma spec de feature (NN-slug.md) encontrada")
 
@@ -91,6 +105,9 @@ def main(argv):
 
         if f not in index_text:
             errors.append(f"{f}: não aparece em index.md")
+
+        if "## 2. Stack aplicável" not in text:
+            errors.append(f"{f}: falta a seção '2. Stack aplicável'")
 
         st = STATUS_RE.search(text)
         if not st:

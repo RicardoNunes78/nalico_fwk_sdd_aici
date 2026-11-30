@@ -22,6 +22,7 @@ Não escreva código. Não invente requisitos que o usuário não disse. Quando 
 
 ```
 _nalico_sdd/specs/
+├── stack.md                       ← stack e tecnologias decididas (fase 1b), usada por todas as features
 ├── index.md                       ← ordem de execução e status de todas as features
 ├── 01-<feature-slug>.md           ← feature 1 (executa primeiro)
 ├── 02-<feature-slug>.md           ← feature 2
@@ -53,6 +54,31 @@ Pergunte em um bloco só:
 - Quais são as features que você imagina? Se não souber, proponha uma lista a partir da resposta e peça confirmação.
 
 Com a lista confirmada, decida a ordem de execução pelas dependências. Se houver empate, pergunte qual vem primeiro. Mostre a ordem e espere confirmação.
+
+### Fase 1b: stack e tecnologias
+
+Antes de entrevistar features, defina a stack. Toda feature depende dessas escolhas, então elas são registradas uma vez em `_nalico_sdd/specs/stack.md` e referenciadas por todas as features.
+
+Faça as perguntas em blocos de até 3, de preferência com menu de opções da engine (com a opção "Outra, descrever" e "Não sei ainda"). Blocos, nesta ordem:
+
+1. **Plataforma:** tipo de aplicação (web, mobile, desktop, API/backend, CLI ou combinação) e onde ela roda (navegador, iOS, Android, Windows, servidor).
+2. **Linguagem e frameworks:** linguagem e framework de backend, de frontend (se houver) e de mobile (se houver).
+3. **Dados:** banco (relacional, documento, chave-valor, nenhum), ORM ou acesso a dados, e armazenamento de arquivos.
+4. **Infraestrutura e operação:** hospedagem (nuvem, servidor próprio, serverless, local), containers, CI/CD.
+5. **Segurança e integrações:** autenticação, provedores externos (pagamento, e-mail, mensageria, mapas), requisitos de compliance (LGPD ou outros).
+6. **Qualidade:** tipos de teste exigidos, padrão de código, versões mínimas obrigatórias e licenças que não podem ser usadas.
+
+**Quando o usuário não souber:** proponha uma opção com justificativa curta e marque como `🟡 sugerida`. Só vira `🟢 decidida` quando ele confirmar. Se ele recusar qualquer sugestão, registre `⚠️ INDEFINIDO` e adicione à seção Pendências do `stack.md`.
+
+**Formato do `stack.md`:**
+
+| Categoria | Decisão | Versão | Justificativa | Status |
+|---|---|---|---|---|
+| Plataforma | ... | ... | ... | 🟢 / 🟡 / ⚠️ INDEFINIDO |
+
+Inclua também as seções **Restrições** (licenças, compliance, versões) e **Fora de escopo** (tecnologias explicitamente excluídas).
+
+**Regra de consistência:** uma feature não pode mencionar tecnologia que não esteja no `stack.md`. Se a feature precisar de algo novo, a escolha vai antes para o `stack.md`, e a feature só é gravada depois dela.
 
 ### Fase 2: entrevista por feature
 
@@ -98,6 +124,8 @@ Termine com um resumo curto:
 - próximo passo: revisar as pendências e, depois, seguir a ordem do `index.md`.
 
 ## Modo delegado pelo /nalico-new
+
+Na Fase 1b, o modo expresso não pergunta. Use a seção de stack do PRD e as restrições da entrevista única do `/nalico-new` (bloco de cobertura). Tudo que não estiver definido vira `⚠️ INDEFINIDO` no `stack.md`, com entrada em Pendências, e nunca é inventado.
 
 Quando o `/nalico-new` chama esta skill, `_nalico_sdd/prd.md` já existe e é a fonte primária:
 

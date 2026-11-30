@@ -57,6 +57,8 @@ Abra o Claude Code na pasta de teste e digite `/nalico-specs`.
 - Escopo: agendamento online, cadastro de profissionais e cobrança no fechamento.
 - Features: cadastro de profissionais, agendamento e pagamento.
 
+**Stack (fase 1b):** o agente deve perguntar, em blocos, plataforma, linguagem e frameworks, dados, infraestrutura, segurança e integrações, e qualidade. Respostas sugeridas: web com navegador; backend em Node.js com Fastify; frontend em React; banco PostgreSQL com Prisma; hospedagem em nuvem; autenticação por e-mail e senha; pagamento via Pix por provedor externo; testes unitários com Vitest. Para testar o caminho de dúvida, responda "não sei" em infraestrutura: o agente deve sugerir uma opção marcada como 🟡 e só gravar como 🟢 depois da sua confirmação.
+
 **Ordem esperada:** cadastro de profissionais (01), agendamento (02), pagamento (03). O agendamento depende do cadastro, e o pagamento depende do agendamento.
 
 **Entrevista por feature:** responda com regras concretas. Exemplos:
@@ -70,6 +72,8 @@ Para testar a validação, responda uma vez com algo vago, por exemplo "o sistem
 ### O que observar
 
 - [ ] O agente faz a visão geral antes de entrevistar as features.
+- [ ] A fase de stack acontece antes das features, em blocos, e cada bloco tem a opção "Não sei ainda".
+- [ ] Tecnologia não sabida é sugerida como 🟡 e só vira 🟢 depois da sua confirmação.
 - [ ] Ele propõe a ordem e pede confirmação antes de gravar.
 - [ ] As perguntas por feature vêm em grupos de no máximo 3.
 - [ ] A resposta vaga é contestada, e não aceita sem valor.
@@ -80,7 +84,10 @@ Para testar a validação, responda uma vez com algo vago, por exemplo "o sistem
 - `_nalico_sdd/specs/01-cadastro-profissionais.md`
 - `_nalico_sdd/specs/02-agendamento.md`
 - `_nalico_sdd/specs/03-pagamento.md`
+- `_nalico_sdd/specs/stack.md`
 - `_nalico_sdd/specs/index.md`
+
+Cada feature deve ter a seção `2. Stack aplicável`, usando só tecnologias de `stack.md`.
 
 Valide com o verificador:
 
