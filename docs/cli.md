@@ -20,7 +20,7 @@ Expected format:
   | |\ \  __/\ V /  __/ |  \__ \ (_| |
   \_| \_\___| \_/ \___|_|  |___/\__,_|  by sandeco
 
-  AI-Powered Reverse Engineering Framework
+  AI-Powered NALICO Spec Driven Development & AI-conducted interviews
 ```
 
 ---
