@@ -17,6 +17,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - `docs/roteiro-teste-nalico-specs.md`: step-by-step test plan for `/nalico-specs` and the greenfield flow.
 
 ### Changed
+- Interview style: requirement questions use menus with a recommendation (`(recomendado)`, Enter accepts it) and "Outra (descrever)". Shared rule in `agents/nalico/references/interview-style.md` and in every engine entry template.
+- `/nalico`: documentation level menu now recommends **Completo**, and Enter selects it (previously Enter selected Essencial). Language and plan-approval questions use menus.
+
 - Project renamed from Reversa to Nalico: package name, CLI command, output folders (`_nalico_sdd/`, `.nalico/`), agent names (`nalico-*`) and documentation.
 - Copyright notice in `LICENSE` now includes the maintainer of the derived project, in addition to the original copyright.
 - Project links now point to the derived repository. The original project is still credited in `NOTICE.md`.

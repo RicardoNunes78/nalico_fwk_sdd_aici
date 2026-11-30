@@ -90,6 +90,8 @@ Inclua também as seções **Restrições** (licenças, compliance, versões) e 
 
 ### Fase 2: entrevista por feature
 
+Siga `agents/nalico/references/interview-style.md`: escolhas fechadas (tipo de regra, prioridade, sim/não, ordem) viram menu com recomendação. Texto livre fica para regras, dados e exceções.
+
 Faça uma feature por vez, em rodadas de **no máximo 3 perguntas** para não sobrecarregar o usuário. Cubra, nesta ordem:
 
 1. **Objetivo**: o que a feature resolve, em uma frase.

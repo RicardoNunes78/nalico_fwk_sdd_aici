@@ -13,12 +13,12 @@ Compare `.nalico/version` com o npm registry. Se houver versão mais nova, infor
 
 ## 3. Coleta de informações (somente se state.json estiver vazio)
 
-Se `user_name` estiver em branco, pergunte uma de cada vez:
+Se `user_name` estiver em branco, pergunte uma de cada vez, no formato de `references/interview-style.md`:
 
-- "Qual é o seu nome?"
-- "Em qual idioma você prefere que os agentes se comuniquem com você? (ex: pt-br, en-us)"
-- "Em qual idioma as especificações devem ser geradas? (ex: Português, English)"
-- "Qual é o nome deste projeto?"
+- "Qual é o seu nome?" (texto livre)
+- **Idioma do chat** (menu): [1] pt-br (recomendado, se o usuário escreveu em português), [2] en-us, [3] es-es, [4] Outra (descrever).
+- **Idioma dos documentos** (menu): [1] Português (recomendado), [2] English, [3] Español, [4] Outra (descrever).
+- "Qual é o nome deste projeto?" (texto livre; padrão: nome da pasta)
 
 Salve as respostas em `.nalico/state.json` nos campos `user_name`, `chat_language`, `doc_language` e `project`.
 Consulte `references/state-schema.md` para o schema completo.
@@ -40,13 +40,19 @@ Verifique se `.nalico/plan.md` já existe:
 **Se o arquivo já existe** (criado pelo instalador):
 - Leia o arquivo
 - Apresente um resumo do plano ao usuário
-- Pergunte: "O plano está aprovado ou quer ajustar algo antes de começar?"
+- Pergunte com o menu de aprovação abaixo.
 
 **Se o arquivo não existe** (instalação manual):
 1. Analise rapidamente a estrutura de pastas raiz (exclua: `node_modules`, `.git`, `.nalico`, `_nalico_sdd`, `dist`, `build`, `coverage`, `__pycache__`)
 2. Identifique os módulos e componentes principais
 3. Crie `.nalico/plan.md` com as tarefas estruturadas por fase (use o template do plano padrão, adaptando a fase 2 com os módulos reais identificados)
-4. Apresente o plano e pergunte: "O plano está aprovado ou quer ajustar algo?"
+4. Apresente o plano e pergunte com o menu de aprovação abaixo.
+
+**Menu de aprovação** (formato em `references/interview-style.md`):
+
+  [1] Aprovar e iniciar o Scout (recomendado)
+  [2] Ajustar uma parte do plano (descrever)
+  [3] Ver o `plan.md` completo antes de decidir
 
 ## 6. Atualização do estado
 

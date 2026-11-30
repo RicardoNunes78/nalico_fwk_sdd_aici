@@ -25,3 +25,11 @@ Quando o usuário digitar `/nalico` ou a palavra `nalico` sozinha em uma mensage
 ## Regra não-negociável
 
 {{NALICO_POLICY}}
+
+## Estilo de entrevista
+
+Quando precisar coletar requisitos ou decisões do usuário, faça em forma de entrevista:
+- escolhas fechadas viram menu de opções, com uma recomendação marcada como `(recomendado)` e a opção "Outra (descrever)";
+- texto livre só para nomes, descrições e regras de negócio;
+- Enter aceita a recomendação;
+- o formato completo está em `agents/nalico/references/interview-style.md` (ou `.agents/skills/nalico/references/interview-style.md`).
