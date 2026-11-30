@@ -6,7 +6,7 @@ This document describes how the licensing of the Framework Nalico IA is organize
 
 ## 1. Current licensing
 
-- All code distributed in this repository is licensed under the MIT License, including contributions by NALICO and code originally released by Sandeco.
+- All code distributed in this repository is licensed under the MIT License, including contributions by NALICO and code originally released by sandeco.
 - Third-party components keep their own licenses. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - Code already published under MIT remains under MIT. Nothing in this document restricts rights granted by earlier MIT releases.
 

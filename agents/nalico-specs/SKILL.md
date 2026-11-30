@@ -46,6 +46,8 @@ _nalico_sdd/specs/
 1. Verifique se `_nalico_sdd/specs/` já existe. Se existir, leia `index.md` e as features atuais. Pergunte se o usuário quer **acrescentar** features ou **recomeçar**. Recomeçar exige confirmação explícita antes de apagar qualquer arquivo.
 2. Se existir `_nalico_sdd/` com artefatos de outro fluxo (por exemplo `prd.md` do `/nalico-new` ou o levantamento do `/nalico`), leia-os como contexto. Não os copie: referencie-os quando algo for reaproveitado.
 
+3. Se `.nalico/brief.md` existir (informado na instalação), leia-o como ponto de partida. Não repita "o que você quer construir?": use o brief para propor a visão geral e a lista de features na Fase 1.
+
 ### Fase 1: visão geral (uma rodada)
 
 Pergunte em um bloco só:

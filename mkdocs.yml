@@ -5,7 +5,7 @@ site_author: sandeco
 repo_url: https://github.com/RicardoNunes78/nalico_fwk_sdd_aici
 repo_name: RicardoNunes78/nalico_fwk_sdd_aici
 edit_uri: edit/main/docs/
-copyright: '"Nalico" by sandeco'
+copyright: '"Nalico" by SDD & AICI'
 
 theme:
   name: material

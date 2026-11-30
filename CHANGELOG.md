@@ -17,6 +17,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - `docs/roteiro-teste-nalico-specs.md`: step-by-step test plan for `/nalico-specs` and the greenfield flow.
 
 ### Changed
+- Installer: every question from item 2 on can go back to the previous item. Lists and checkboxes have a "← Voltar ao item anterior" option, and text fields accept `/voltar`. The previous answer is kept as the default. Engine, general and stack questions run through one controller (`lib/installer/wizard.js`).
+- Installer: new question 3, "Brief: o que você quer construir?", saved to `.nalico/brief.md`. Later questions are renumbered (4 to 9), and stack questions are now 10 to 18. `/nalico-specs` uses the brief as its starting point.
 - Interview style: requirement questions use menus with a recommendation (`(recomendado)`, Enter accepts it) and "Outra (descrever)". Shared rule in `agents/nalico/references/interview-style.md` and in every engine entry template.
 - `/nalico`: documentation level menu now recommends **Completo**, and Enter selects it (previously Enter selected Essencial). Language and plan-approval questions use menus.
 
