@@ -59,6 +59,14 @@ Com a lista confirmada, decida a ordem de execução pelas dependências. Se hou
 
 Antes de entrevistar features, defina a stack. Toda feature depende dessas escolhas, então elas são registradas uma vez em `_nalico_sdd/specs/stack.md` e referenciadas por todas as features.
 
+**Se `.nalico/stack.json` existir** (stack escolhida na instalação), não refaça as perguntas:
+
+1. Leia o arquivo e mostre a stack em tabela. Itens com `status: decided` viram 🟢 decidida (o usuário escolheu na instalação). Itens com `status: undefined` viram ⚠️ INDEFINIDO.
+2. Pergunte só: confirmar tudo, alterar algum item, ou decidir os indefinidos. Para decidir, use o mesmo menu de opções da instalação, com sugestões.
+3. Grave `_nalico_sdd/specs/stack.md` a partir desse arquivo, com o campo `notes` na seção Restrições.
+
+Só faça os blocos de perguntas abaixo quando `.nalico/stack.json` não existir.
+
 Faça as perguntas em blocos de até 3, de preferência com menu de opções da engine (com a opção "Outra, descrever" e "Não sei ainda"). Blocos, nesta ordem:
 
 1. **Plataforma:** tipo de aplicação (web, mobile, desktop, API/backend, CLI ou combinação) e onde ela roda (navegador, iOS, Android, Windows, servidor).
@@ -125,7 +133,7 @@ Termine com um resumo curto:
 
 ## Modo delegado pelo /nalico-new
 
-Na Fase 1b, o modo expresso não pergunta. Use a seção de stack do PRD e as restrições da entrevista única do `/nalico-new` (bloco de cobertura). Tudo que não estiver definido vira `⚠️ INDEFINIDO` no `stack.md`, com entrada em Pendências, e nunca é inventado.
+Na Fase 1b, o modo expresso não pergunta. Se `.nalico/stack.json` existir, use-o como fonte. Caso contrário, use a seção de stack do PRD e as restrições da entrevista única do `/nalico-new` (bloco de cobertura). Tudo que não estiver definido vira `⚠️ INDEFINIDO` no `stack.md`, com entrada em Pendências, e nunca é inventado.
 
 Quando o `/nalico-new` chama esta skill, `_nalico_sdd/prd.md` já existe e é a fonte primária:
 

@@ -44,6 +44,13 @@ Respostas sugeridas no instalador:
 - [ ] `.nalico/state.json` existe.
 - [ ] Nenhum arquivo do projeto fora de `.nalico/` e `_nalico_sdd/` foi criado ou alterado.
 
+### Stack da instalação
+
+Durante o `install`, o instalador faz as perguntas de stack (tipo de aplicação, linguagem, framework, ORM, frontend, banco, bibliotecas, hospedagem e observações). Cada pergunta tem sugestões marcadas e a opção "Ainda não decidi".
+
+- [ ] `.nalico/stack.json` existe e contém os campos respondidos.
+- [ ] Itens marcados como "Ainda não decidi" aparecem com `status: undefined`.
+
 ## 3. Cenário A: /nalico-specs direto (modo guiado)
 
 Abra o Claude Code na pasta de teste e digite `/nalico-specs`.
