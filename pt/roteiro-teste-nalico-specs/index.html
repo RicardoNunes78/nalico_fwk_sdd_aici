@@ -2382,6 +2382,7 @@
 <li>Escopo: agendamento online, cadastro de profissionais e cobrança no fechamento.</li>
 <li>Features: cadastro de profissionais, agendamento e pagamento.</li>
 </ul>
+<p><strong>Stack (fase 1b):</strong> o agente deve perguntar, em blocos, plataforma, linguagem e frameworks, dados, infraestrutura, segurança e integrações, e qualidade. Respostas sugeridas: web com navegador; backend em Node.js com Fastify; frontend em React; banco PostgreSQL com Prisma; hospedagem em nuvem; autenticação por e-mail e senha; pagamento via Pix por provedor externo; testes unitários com Vitest. Para testar o caminho de dúvida, responda "não sei" em infraestrutura: o agente deve sugerir uma opção marcada como 🟡 e só gravar como 🟢 depois da sua confirmação.</p>
 <p><strong>Ordem esperada:</strong> cadastro de profissionais (01), agendamento (02), pagamento (03). O agendamento depende do cadastro, e o pagamento depende do agendamento.</p>
 <p><strong>Entrevista por feature:</strong> responda com regras concretas. Exemplos:</p>
 <ul>
@@ -2393,6 +2394,8 @@
 <h3 id="o-que-observar">O que observar<a class="headerlink" href="#o-que-observar" title="Permanent link">&para;</a></h3>
 <ul>
 <li>[ ] O agente faz a visão geral antes de entrevistar as features.</li>
+<li>[ ] A fase de stack acontece antes das features, em blocos, e cada bloco tem a opção "Não sei ainda".</li>
+<li>[ ] Tecnologia não sabida é sugerida como 🟡 e só vira 🟢 depois da sua confirmação.</li>
 <li>[ ] Ele propõe a ordem e pede confirmação antes de gravar.</li>
 <li>[ ] As perguntas por feature vêm em grupos de no máximo 3.</li>
 <li>[ ] A resposta vaga é contestada, e não aceita sem valor.</li>
@@ -2403,8 +2406,10 @@
 <li><code>_nalico_sdd/specs/01-cadastro-profissionais.md</code></li>
 <li><code>_nalico_sdd/specs/02-agendamento.md</code></li>
 <li><code>_nalico_sdd/specs/03-pagamento.md</code></li>
+<li><code>_nalico_sdd/specs/stack.md</code></li>
 <li><code>_nalico_sdd/specs/index.md</code></li>
 </ul>
+<p>Cada feature deve ter a seção <code>2. Stack aplicável</code>, usando só tecnologias de <code>stack.md</code>.</p>
 <p>Valide com o verificador:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>python<span class="w"> </span><span class="s2">"C:/_Dev/Nalico IA FWK/scripts/check-specs.py"</span><span class="w"> </span>_nalico_sdd/specs
 </code></pre></div>
